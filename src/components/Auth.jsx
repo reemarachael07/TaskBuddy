@@ -12,7 +12,7 @@ function Auth({ onLogin }) {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/auth/${isRegister ? 'register' : 'login'}`,
+        `https://taskbuddy-2n97.onrhttps://taskbuddy-2n97.onrender.com/api/auth/ender.com${isRegister ? 'register' : 'login'}`,
         {
           method: 'POST',
           headers: {

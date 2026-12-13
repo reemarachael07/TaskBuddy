@@ -19,7 +19,7 @@ function App() {
   useEffect(() => {
     if (!user || !token) return;
 
-    fetch('http://localhost:5000/api/tasks', {
+    fetch('https://taskbuddy-2n97.onrender.com/api/tasks', {
       headers: {
         Authorization: `Bearer ${token}`
       }
@@ -38,7 +38,7 @@ function App() {
   };
 
   const addTask = async (newTask) => {
-    const response = await fetch('http://localhost:5000/api/tasks', {
+    const response = await fetch('https://taskbuddy-2n97.onrender.com/api/tasks', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -58,7 +58,7 @@ function App() {
   };
 
   const deleteTask = async (id) => {
-    const response = await fetch(`http://localhost:5000/api/tasks/${id}`, {
+    const response = await fetch(`https://taskbuddy-2n97.onrender.com/api/tasks/${id}`, {
       method: 'DELETE',
       headers: {
         Authorization: `Bearer ${token}`
@@ -74,7 +74,7 @@ function App() {
   };
 
   const editTask = async (id, newName) => {
-    const response = await fetch(`http://localhost:5000/api/tasks/${id}`, {
+    const response = await fetch(`https://taskbuddy-2n97.onrender.com/api/tasks/${id}`, {
       method: 'PUT',
       headers: {
         'Content-Type': 'application/json',
@@ -96,7 +96,7 @@ function App() {
   const toggleTask = async (id) => {
     const task = tasks.find(task => task._id === id);
 
-    const response = await fetch(`http://localhost:5000/api/tasks/${id}`, {
+    const response = await fetch(`https://taskbuddy-2n97.onrender.com/api/tasks/${id}`, {
       method: 'PUT',
       headers: {
         'Content-Type': 'application/json',
