@@ -11,8 +11,7 @@ function Auth({ onLogin }) {
     e.preventDefault();
 
     try {
-      const response = await fetch(
-        `https://taskbuddy-2n97.onrhttps://taskbuddy-2n97.onrender.com/api/auth/ender.com${isRegister ? 'register' : 'login'}`,
+      const response = await fetch(`https://taskbuddy-2n97.onrender.com/api/auth/${isRegister ? 'register' : 'login'}`,
         {
           method: 'POST',
           headers: {
